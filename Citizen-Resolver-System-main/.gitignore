@@ -1,0 +1,36 @@
+## Dependencies
+node_modules/
+
+## Environment variables
+.env.*.local
+
+## Logs
+*.log
+logs/
+
+## Runtime data
+data/
+uploads/
+server/uploads/
+
+## Build output
+dist/
+
+## OS / Editor
+.DS_Store
+.idea/
+.replit
+.agents/
+
+## Root clutter / generated assets
+attached_assets/
+.gsd/
+
+## Debug
+server/debug_*.json
+server/logs/
+server/scripts/scratch/
+server/error.log
+
+.vercel
+config.bat
